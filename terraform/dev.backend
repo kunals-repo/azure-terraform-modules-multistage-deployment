@@ -1,3 +1,10 @@
+// while configuring the multi-stage backend for multiple environment , since we are getting error : remove terraform & backend keywords.
+// we have remove that keywords from this file & but again giving error that : since all files in .tf extension. 
+// It not accepting key-value pair & giving red underlined error on every line
+
+// hence, we are keeping this file for that error study.
+    
+
 
 resource_group_name  = "backend-storage-acct"
 storage_account_name = "terraformstatefile2605"
