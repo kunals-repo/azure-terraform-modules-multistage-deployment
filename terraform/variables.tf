@@ -1,12 +1,5 @@
-#this file is created for variables
+# This file is created for VNET variables
 
-# variable "acct-name" {
-#     type = string
-# }
-# variable "replication-type" {
-#     type = string
-  
-# }
 
 variable "nsg-name" {
     type = string
@@ -26,3 +19,7 @@ variable "subnet-ip" {
 variable "environment-name" {
     type = string
 }
+
+
+
+
