@@ -55,14 +55,28 @@ terraform-multi-stage/
 │   └── workflows/
 │       └── terraform-deploy.yml
 │
-├── terraform/
-│   ├── main.tf
-│   ├── variables.tf
-│   ├── dev.tfvars
-│   ├── test.tfvars
-│   ├── prod.tfvars
-│   │
-│   └── vnet-modules/
+├── Environments/
+|   |- dev/
+│      ├── main.tf
+│      ├── variables.tf
+│      ├── dev.tfvars
+│      ├── backend file
+│   
+│
+|   |- test/
+│      ├── main.tf
+│      ├── variables.tf
+│      ├── test.tfvars
+│      ├── backend file
+|
+|   |- prod/
+│      ├── main.tf
+│      ├── variables.tf
+│      ├── prod.tfvars
+│      ├── backend file
+|
+|
+├── Vnet-modules/
 │       └── output.tf
 │       └── variables.tf
 │       └── vnet-main.tf
